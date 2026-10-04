@@ -222,19 +222,20 @@ Long-running work across **SAP architecture, enterprise transformation, integrat
 
 Relevant areas include S/4HANA & RISE, SAP MDG, BTP & Integration Suite, RFC/BAPI, IDoc, OData, REST/SOAP APIs, Clean Core, LeanIX, Signavio and architecture governance.
 
-## Work with me
+## Bring me a failure
 
-I am available for selected **contract engineering, consulting and technical collaboration** engagements where reliability, correctness and integration quality matter.
+The fastest way to start is with a **non-confidential failure description, sample log, telemetry extract, reproducible test case, or system boundary** and the engineering question you need answered.
 
-Typical engagements include:
+Typical engagements:
 
-- **Apache SeaTunnel & data integration** — connector development, validation, integration troubleshooting and focused upstream-compatible fixes
-- **Distributed systems reliability** — failure analysis, runtime correctness, concurrency/lifecycle issues and regression engineering
-- **AI infrastructure** — routing, orchestration, request-path reliability and production-focused infrastructure work
-- **Observability & telemetry** — instrumentation, diagnostics, failure reconstruction and evidence-driven debugging
-- **Developer infrastructure** — CI reliability, change-impact analysis, engineering automation and integration tooling
-- **Technical architecture** — system boundaries, integration architecture and reliability-focused design review
+- **Autonomous failure reconstruction** — incident timeline, first material divergence, evidence and explicit uncertainty
+- **PX4 / robotics telemetry analysis** — log-driven reconstruction and reproducible findings
+- **Multi-sensor validation** — timing, provenance, stale/late evidence and disagreement analysis
+- **Reliability & integration debugging** — focused reproduction, root-cause evidence and regression coverage
+- **Evidence packs & replay** — deterministic cases that engineering teams can inspect and rerun
+- **AI / distributed infrastructure** — routing, runtime correctness, observability and integration failures
 
-**Contract / consulting enquiries:** **info@pamilanga.com**  
-PAMIR-CUAS technical evaluation and integration: **cuas@pamilanga.com**  
-PAMIR IGNIS independent evaluation / pilot dialogue: **info@pamilanga.com**
+Good starting questions: **Where did behaviour first diverge? What evidence supports the finding? Can the failure be reproduced? What evidence is still missing?**
+
+**Engineering / contract enquiries:** **info@pamilanga.com**  
+PAMIR-CUAS technical evaluation: **cuas@pamilanga.com**
