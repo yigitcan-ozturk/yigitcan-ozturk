@@ -1,12 +1,12 @@
 # Yiğitcan Öztürk
 
-**Systems & Reliability Engineer | Distributed Systems · Data Infrastructure · AI Infrastructure · Open Source**
+**Autonomous Systems Validation & Evidence Engineer | Robotics · PX4 / ROS 2 · Multi-Sensor Systems · Reliability**
 
-I work on **reliability and correctness problems across distributed systems, data infrastructure and AI infrastructure** — backed by upstream contributions to projects including Apache SeaTunnel, vLLM, OpenTelemetry and Prefect.
+I help robotics and autonomous-system teams **reconstruct failures, identify the first material divergence, validate multi-sensor behaviour, and turn logs into reproducible engineering evidence**.
 
-> **Available for selected contract engineering & consulting engagements**  
-> Distributed systems reliability · Apache SeaTunnel integrations · connector engineering · production debugging · observability · AI infrastructure  
-> **Contract / consulting:** info@pamilanga.com
+> **What failed first — and what evidence proves it?**  
+> Send a non-confidential failure description, telemetry/log sample, or reproducible test case.  
+> **Engineering enquiries:** info@pamilanga.com
 
 ## Engineering portfolio
 
