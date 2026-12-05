@@ -8,8 +8,7 @@ I work on reproducible failure analysis, runtime correctness, telemetry, integra
 
 [Website](https://www.pamilanga.com) · [LinkedIn](https://www.linkedin.com/in/yigitcan-ozturk-7920213a3/) · **info@pamilanga.com**
 
-## Open-source contributions
-
+## Selected merged upstream contributions
 
 | Project | Contribution |
 | --- | --- |
@@ -42,6 +41,9 @@ I work on reproducible failure analysis, runtime correctness, telemetry, integra
 | [PAMIR](https://github.com/yigitcan-ozturk/pamir) | Offline PX4 telemetry forensics and incident reconstruction |
 | [impactctl](https://github.com/yigitcan-ozturk/impactctl) | Deterministic change-impact analysis |
 | [bidlint](https://github.com/yigitcan-ozturk/bidlint) | Evidence-first engineering procurement and technical compliance |
+| [code-evidence-mcp](https://github.com/yigitcan-ozturk/code-evidence-mcp) | Evidence-aware MCP tooling |
+| [supplier-scorecard](https://github.com/yigitcan-ozturk/supplier-scorecard) | Structured supplier evaluation |
+| [PAMIR-CUAS](https://github.com/yigitcan-ozturk/pamir-cuas) | Research programme for detection evidence and independent validation |
 
 PAMIR v0.1 reports results on five public incident logs and three healthy controls; this is a limited benchmark, not a claim of general field validation.
 
@@ -60,6 +62,8 @@ At PAMILANGA, our work spans autonomous-system diagnostics, grid analytics, vine
 - PX4 / robotics telemetry and engineering validation
 - API integration, data pipelines and observability
 - Evidence-backed technical pilots
+
+Typical engagement deliverables include a reproducible test case, documented findings, regression evidence and explicit validation limitations. Scope and acceptance criteria are agreed before work begins.
 
 Send a non-confidential problem description, sample log or reproducible test case to **info@pamilanga.com**.
 
