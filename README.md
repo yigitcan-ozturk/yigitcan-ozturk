@@ -12,6 +12,8 @@ I work on reproducible failure analysis, runtime correctness, telemetry, integra
 
 | Project | Contribution |
 | --- | --- |
+| [Galaxy / Filament #966](https://github.com/galaxy-io/filament/pull/966) | Expanded RabbitMQ Streams source reliability coverage with 32 new test functions across seven files; statement coverage increased from 22.0% to 57.6%; approved and merged into `main` |
+| [Galaxy / Filament #477](https://github.com/galaxy-io/filament/pull/477) | Initial replayable RabbitMQ Streams source contribution using durable offsets; subsequently completed and validated by maintainers against a real broker and merged |
 | [Apache SeaTunnel #12574](https://github.com/apache/seatunnel/pull/12574) | ClickHouse Source `host` declarative nonblank validation with focused factory regression coverage; approved and merged into `dev` |
 | [Apache SeaTunnel #12519](https://github.com/apache/seatunnel/pull/12519) | RabbitMQ Sink `queue_name` declarative nonblank validation with focused factory regression coverage and bilingual documentation; approved by two reviewers and merged into `dev` |
 | [Apache SeaTunnel #12490](https://github.com/apache/seatunnel/pull/12490) | TDengine declarative required-option validation, focused regression tests and bilingual documentation; approved by two reviewers and merged into `dev` |
