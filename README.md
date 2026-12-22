@@ -10,8 +10,11 @@ I work on reproducible failure analysis, runtime correctness, telemetry, integra
 
 ## Selected merged upstream contributions
 
+**20 merged upstream pull requests across 8 repositories** as of 22 December 2026. Contributions span AI infrastructure, distributed data systems, observability, robotics and reliability testing.
+
 | Project | Contribution |
 | --- | --- |
+| [vLLM Semantic Router #3909](https://github.com/vllm-project/semantic-router/pull/3909) | Shared Go 1.25 setup across PR workflows; cache keys cover all five `go.sum` files on main. Maintainer-approved, DCO and PR checks passed, and merged on 22 December 2026. |
 | [Galaxy / Filament #966](https://github.com/galaxy-io/filament/pull/966) | Expanded RabbitMQ Streams source reliability coverage with 32 new test functions across seven files; statement coverage increased from 22.0% to 57.6%; approved and merged into `main` |
 | [Galaxy / Filament #477](https://github.com/galaxy-io/filament/pull/477) | Initial replayable RabbitMQ Streams source contribution using durable offsets; subsequently completed and validated by maintainers against a real broker and merged |
 | [Apache SeaTunnel #12574](https://github.com/apache/seatunnel/pull/12574) | ClickHouse Source `host` declarative nonblank validation with focused factory regression coverage; approved and merged into `dev` |
